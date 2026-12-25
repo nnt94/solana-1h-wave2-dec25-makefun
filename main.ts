@@ -33,7 +33,7 @@ import { createInterface } from 'node:readline';
 const P = {
   medWin: 24, // median anchor window, bars
   scaleWin: 48, // hourly returns used for the MAD scale
-  entryZ: -1.8, // deviation, in scale units, that counts as a dip
+  entryZ: -2.0, // deviation, in scale units, that counts as a dip
   minDip: 0.006, // and at least this far below the median (log)
   exitZ: -0.25, // back near the median: take the reversion
   riseSlope: 0.03, // 24h median this far above the prior 24h median = rising anchor
