@@ -26,7 +26,12 @@ came in), a volatility-scaled stop if it keeps sinking, or a time-stop
 after half a day — a reversion that has not happened by then is not
 coming, and the capital is freed. An equity brake shrinks new buys
 after drawdowns, and small probes top up the trade count toward the
-guardrail minimum when quiet markets gave too few real trades.
+guardrail minimum when quiet markets gave too few real trades. When
+the 24-hour median anchor itself is rising against the prior day, a
+shallower pullback below it suffices and the exit rides past the
+median — pure reversion never beats buy-and-hold in a real uptrend,
+and beating it is the qualifying bar — but every entry is still
+below its own median; it never buys strength.
 
 Fully deterministic: no randomness, no clock, no network. Same bars
 in, same orders out.
